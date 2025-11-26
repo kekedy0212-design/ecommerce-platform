@@ -4,11 +4,16 @@
     <meta charset="utf-8">
     <title>Redirecting...</title>
     <script>
-      // GitHub Pages 单页应用重定向
-      sessionStorage.redirect = location.pathname;
+      // 单页应用重定向
+      var path = window.location.pathname;
+      if (path.startsWith('/ecommerce-platform')) {
+        path = path.replace('/ecommerce-platform', '');
+      }
+      sessionStorage.redirect = path;
     </script>
     <meta http-equiv="refresh" content="0;URL='/ecommerce-platform/'">
   </head>
   <body>
+    <p>Redirecting...</p>
   </body>
 </html>
