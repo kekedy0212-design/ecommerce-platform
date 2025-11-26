@@ -1,0 +1,125 @@
+// src/mock/products.js
+const mockProducts = [
+  {
+    id: 1,
+    name: 'iPhone 14 Pro',
+    categoryId: 1,
+    price: 7999,
+    originalPrice: 8999,
+    image: '/images/products/iphone.png',  // 使用 .png
+    rating: 4.8,
+    reviewCount: 256,
+    sales: 1200,
+    stock: 50,
+    description: '新款iPhone，搭载A16芯片，4800万像素主摄',
+    tags: ['热门', '新品', '苹果'],
+  },
+  {
+    id: 2,
+    name: 'MacBook Pro',
+    categoryId: 2,
+    price: 12999,
+    originalPrice: 14999,
+    image: '/images/products/macbook.png',  // 使用 .png
+    rating: 4.9,
+    reviewCount: 189,
+    sales: 800,
+    stock: 30,
+    description: '专业级笔记本电脑，M2芯片',
+    tags: ['热销', '办公'],
+  },
+  {
+    id: 3,
+    name: 'AirPods Pro',
+    categoryId: 1,
+    price: 1899,
+    originalPrice: 1999,
+    image: '/images/products/airpods.png',  // 使用 .png
+    rating: 4.7,
+    reviewCount: 456,
+    sales: 2500,
+    stock: 100,
+    description: '主动降噪无线耳机',
+    tags: ['配件', '无线'],
+  },
+  {
+    id: 4,
+    name: 'iPad Air',
+    categoryId: 1,
+    price: 4399,
+    originalPrice: 4799,
+    image: '/images/products/ipad.png',  // 使用 .png
+    rating: 4.6,
+    reviewCount: 312,
+    sales: 1500,
+    stock: 0,
+    description: '轻薄便携的平板电脑',
+    tags: ['平板', '便携'],
+  },
+  {
+    id: 5,
+    name: '小米13',
+    categoryId: 1,
+    price: 3999,
+    originalPrice: 4299,
+    image: '/images/products/xiaomi.png',  // 使用 .png
+    rating: 4.5,
+    reviewCount: 189,
+    sales: 900,
+    stock: 80,
+    description: '高性能安卓手机',
+    tags: ['安卓', '性价比'],
+  },
+  {
+    id: 6,
+    name: 'ThinkPad X1',
+    categoryId: 2,
+    price: 8999,
+    originalPrice: 9999,
+    image: '/images/products/thinkpad.png',  // 使用 .png
+    rating: 4.4,
+    reviewCount: 156,
+    sales: 600,
+    stock: 25,
+    description: '商务办公笔记本电脑',
+    tags: ['商务', '办公'],
+  },
+  {
+    id: 7,
+    name: '索尼相机',
+    categoryId: 1,
+    price: 5999,
+    originalPrice: 6999,
+    image: '/images/products/camera.png',  // 使用 .png
+    rating: 4.7,
+    reviewCount: 89,
+    sales: 300,
+    stock: 15,
+    description: '全画幅微单相机',
+    tags: ['摄影', '专业'],
+  },
+  {
+    id: 8,
+    name: '三星显示器',
+    categoryId: 2,
+    price: 1999,
+    originalPrice: 2499,
+    image: '/images/products/monitor.png',  // 使用 .png
+    rating: 4.3,
+    reviewCount: 234,
+    sales: 700,
+    stock: 40,
+    description: '4K超清显示器',
+    tags: ['显示器', '4K'],
+  },
+];
+
+const mockCategories = [
+  { id: 1, name: '手机数码' },
+  { id: 2, name: '电脑办公' },
+  { id: 3, name: '家用电器' },
+  { id: 4, name: '服装鞋帽' },
+  { id: 5, name: '食品生鲜' },
+];
+
+export { mockProducts, mockCategories };
