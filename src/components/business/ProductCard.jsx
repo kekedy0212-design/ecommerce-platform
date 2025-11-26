@@ -23,7 +23,7 @@ const ProductCard = ({ product, onAddToCart }) => {
     };
 
     const fileName = imageMap[product.id];
-    return fileName ? `/images/products/${fileName}` : null;
+    return fileName ? `./images/products/${fileName}` : null;
   };
 
   const handleAddToCart = (e) => {

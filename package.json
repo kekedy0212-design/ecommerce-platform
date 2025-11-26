@@ -2,12 +2,14 @@
   "name": "ecommerce-platform",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://kekedy0212-design.github.io/ecommerce-platform",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "build": "vite build && node deploy.js",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@ant-design/icons": "^6.1.0",

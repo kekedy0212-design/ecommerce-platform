@@ -1,6 +1,6 @@
 // src/App.jsx
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom'; // 改为 HashRouter
 import { useSelector } from 'react-redux';
 import Navbar from './components/common/Navbar';
 import ProductList from './pages/ProductList';
@@ -16,7 +16,7 @@ function App() {
 
   return (
     <ErrorBoundary>
-      <Router>
+      <Router> {/* 现在使用的是 HashRouter */}
         <div className="app">
           <Navbar cartItemCount={cartItemCount} />
           <main className="main-content">
